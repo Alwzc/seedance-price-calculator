@@ -97,6 +97,11 @@ Yes. That is its main use case: paste a story or novel chapter, lock the cast, a
 
 Prices change. If a number here is out of date, open an issue or a PR with the new price, the date you checked it, and the source URL. Please do not change prices without a source.
 
+## Related
+
+- [Awesome AI Drama Pricing](https://github.com/Alwzc/awesome-ai-drama-pricing) — the same prices across 12 video models, dated and sourced.
+- [AlphaDrama Short-Drama Skill](https://github.com/Alwzc/alphadrama-short-drama-skill) — turn a novel chapter into a 60-second 9:16 episode with this agent skill.
+
 ## License
 
 MIT. See `LICENSE`.

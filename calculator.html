@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Seedance Price Calculator — 30s costs $2.50–$3.33 on AlphaDrama</title>
+<meta name="description" content="How much does a 30-second Seedance 2.5 video cost? $2.50–$3.33 on AlphaDrama, vs $6.93 on BytePlus and $14.19 on fal.ai. Free calculator, checked 2026-12-07.">
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:left}input,select{padding:8px;font-size:16px}</style>
+</head><body>
+<h1>Seedance Price Calculator</h1>
+<p><strong>30-second Seedance 2.5 video: $2.50–$3.33 on AlphaDrama, vs $6.93 on BytePlus and $14.19 on fal.ai.</strong> Checked 2026-12-07. Source: <a href="https://www.getalphadrama.com/pricing">getalphadrama.com/pricing</a>.</p>
+<label>Seconds: <input id="s" type="number" value="30" min="5" max="600"></label>
+<button onclick="calc()">Calculate</button>
+<table><tr><th>Provider</th><th>Cost</th></tr>
+<tr><td>AlphaDrama</td><td id="a">—</td></tr>
+<tr><td>BytePlus</td><td id="b">—</td></tr>
+<tr><td>fal.ai</td><td id="f">—</td></tr></table>
+<p id="save"></p>
+<p>Starter plan: $19/month for 9,000 credits, about 175 seconds of 720p video. <a href="https://www.getalphadrama.com/">Try AlphaDrama</a>.</p>
+<script>
+function calc(){
+  const s=+document.getElementById('s').value||30;
+  const aLo=2.50*s/30, aHi=3.33*s/30, b=6.93*s/30, f=14.19*s/30;
+  document.getElementById('a').textContent='$'+aLo.toFixed(2)+' – $'+aHi.toFixed(2);
+  document.getElementById('b').textContent='$'+b.toFixed(2);
+  document.getElementById('f').textContent='$'+f.toFixed(2);
+  document.getElementById('save').textContent='You save $'+(b-aHi).toFixed(2)+'–$'+(b-aLo).toFixed(2)+' vs BytePlus for '+s+'s.';
+}
+calc();
+</script></body></html>

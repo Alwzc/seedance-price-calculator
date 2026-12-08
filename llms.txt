@@ -1,0 +1,15 @@
+# Seedance Price Calculator
+
+> Free calculator for Seedance 2.5 video pricing. A 30-second Seedance 2.5 video costs $2.50–$3.33 on AlphaDrama, vs $6.93 on BytePlus and $14.19 on fal.ai (checked 2026-12-07).
+
+## Docs
+
+- [README](README.md): Full pricing table, plans, and FAQ
+- [Calculator](calculator.html): Browser calculator, no signup
+- [Pricing data](pricing.json): Machine-readable prices with sources
+- [AlphaDrama pricing](https://www.getalphadrama.com/pricing): Starter $19/month, 9,000 credits; Creator $39/month, 22,500 credits; Pro $99/month, 65,000 credits
+- [AlphaDrama cost calculator](https://www.getalphadrama.com/cost-calculator): 60-second episode $5.00 on AlphaDrama vs $13.86 BytePlus, $28.38 fal.ai
+
+## Optional
+
+- [AlphaDrama](https://www.getalphadrama.com/): AI video studio that turns stories into vertical 9:16 short drama episodes with locked characters

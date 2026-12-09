@@ -6,7 +6,7 @@ This is a free, open-source calculator for AI video pricing. Paste a duration, p
 
 Built for short-drama creators, advertisers, and anyone budgeting AI video by the second instead of by the month.
 
-- Live calculator: open `calculator.html` in any browser
+- Live calculator: https://alwzc.github.io/seedance-price-calculator/ (also works offline: open `calculator.html` in any browser)
 - CLI: `python3 calculator.py --seconds 30 --model seedance-2.5`
 - Data: `pricing.json` — machine-readable, updated 2026-12-08
 

@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Seedance Price Calculator — 30s costs $2.50–$3.33 on AlphaDrama</title>
-<meta name="description" content="How much does a 30-second Seedance 2.5 video cost? $2.50–$3.33 on AlphaDrama, vs $6.93 on BytePlus and $14.19 on fal.ai. Free calculator, checked 2026-12-07.">
+<title>Seedance Price Calculator — 30s costs $1.68–$2.32 on AlphaDrama</title>
+<meta name="description" content="How much does a 30-second Seedance 2.5 video cost? $1.68–$2.32 on AlphaDrama, vs $6.93 on BytePlus and $14.19 on fal.ai. Free calculator. AlphaDrama price checked 2026-12-26; BytePlus and fal.ai checked 2026-12-07.">
 <style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:left}input,select{padding:8px;font-size:16px}</style>
 </head><body>
 <h1>Seedance Price Calculator</h1>
-<p><strong>30-second Seedance 2.5 video: $2.50–$3.33 on AlphaDrama, vs $6.93 on BytePlus and $14.19 on fal.ai.</strong> Checked 2026-12-07. Source: <a href="https://www.getalphadrama.com/pricing">getalphadrama.com/pricing</a>.</p>
+<p><strong>30-second Seedance 2.5 video: $1.68–$2.32 on AlphaDrama, vs $6.93 on BytePlus and $14.19 on fal.ai.</strong> AlphaDrama price checked 2026-12-26; BytePlus and fal.ai checked 2026-12-07. On AlphaDrama a clip of up to 30 seconds has one fixed price, so shorter clips cost the same. Source: <a href="https://www.getalphadrama.com/seedance-2-5-express-pricing">AlphaDrama Seedance 2.5 pricing</a>.</p>
 <label>Seconds: <input id="s" type="number" value="30" min="5" max="600"></label>
 <button onclick="calc()">Calculate</button>
 <table><tr><th>Provider</th><th>Cost</th></tr>
@@ -17,11 +17,11 @@
 <script>
 function calc(){
   const s=+document.getElementById('s').value||30;
-  const aLo=2.50*s/30, aHi=3.33*s/30, b=6.93*s/30, f=14.19*s/30;
+  const clips=Math.ceil(s/30), aLo=clips*1100*99/65000, aHi=clips*1100*19/9000, b=6.93*s/30, f=14.19*s/30;
   document.getElementById('a').textContent='$'+aLo.toFixed(2)+' – $'+aHi.toFixed(2);
   document.getElementById('b').textContent='$'+b.toFixed(2);
   document.getElementById('f').textContent='$'+f.toFixed(2);
-  document.getElementById('save').textContent='You save $'+(b-aHi).toFixed(2)+'–$'+(b-aLo).toFixed(2)+' vs BytePlus for '+s+'s.';
+  document.getElementById('save').textContent=b>=aHi?'You save $'+(b-aHi).toFixed(2)+'–$'+(b-aLo).toFixed(2)+' vs BytePlus for '+s+'s.':'At '+s+'s, BytePlus can be cheaper than AlphaDrama.';
 }
 calc();
 </script></body></html>

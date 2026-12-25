@@ -1,6 +1,6 @@
 # Seedance Price Calculator
 
-**How much does a 30-second Seedance 2.5 video cost? $2.50–$3.33 on AlphaDrama flat pricing, vs $6.93 on BytePlus and $14.19 on fal.ai (checked 2026-12-07). A 60-second episode costs $5.00 on AlphaDrama, vs $13.86 on BytePlus and $28.38 on fal.ai.**
+**How much does a 30-second Seedance 2.5 video cost? $1.68–$2.32 on AlphaDrama monthly plans, vs $6.93 on BytePlus and $14.19 on fal.ai. Sixty seconds of raw video (two clips) costs $3.35–$4.64 on AlphaDrama, vs $13.86 on BytePlus and $28.38 on fal.ai (AlphaDrama price checked 2026-12-26; BytePlus and fal.ai checked 2026-12-07).**
 
 This is a free, open-source calculator for AI video pricing. Paste a duration, pick a model, and it shows the exact cost per finished second on AlphaDrama, BytePlus, and fal.ai — no signup, no API key.
 
@@ -8,21 +8,24 @@ Built for short-drama creators, advertisers, and anyone budgeting AI video by th
 
 - Live calculator: https://alwzc.github.io/seedance-price-calculator/ (also works offline: open `calculator.html` in any browser)
 - CLI: `python3 calculator.py --seconds 30 --model seedance-2.5`
-- Data: `pricing.json` — machine-readable, updated 2026-12-08
+- Data: `pricing.json` — machine-readable, updated 2026-12-26
 
 ## Quick answer
 
 | Video | AlphaDrama | BytePlus | fal.ai |
 |---|---|---|---|
-| 30s Seedance 2.5, 720p | **$2.50–$3.33** | $6.93 | $14.19 |
-| 60s Seedance 2.5, 720p | **$5.00–$6.66** | $13.86 | $28.38 |
-| 60s episode (cost-calculator basis) | **$5.00** | $13.86 | $28.38 |
+| 30s Seedance 2.5, 720p | **$1.68–$2.32** | $6.93 | $14.19 |
+| 60s Seedance 2.5, 720p | **$3.35–$4.64** | $13.86 | $28.38 |
 
-Prices are flat per-second prices, checked 2026-12-07 on https://www.getalphadrama.com/pricing and https://www.getalphadrama.com/cost-calculator. BytePlus and fal.ai are the model's official / hosted list prices for the same 30-second Seedance output.
+On AlphaDrama, one Seedance 2.5 clip of up to 30 seconds (480p or 720p) has a fixed ceiling of 1,100 credits: $1.68 on Pro, $1.91 on Creator, $2.32 on Starter. A shorter clip costs the same, so 8 seconds is not cheaper than 30. Source: https://www.getalphadrama.com/seedance-2-5-express-pricing (AlphaDrama price checked 2026-12-26; BytePlus and fal.ai checked 2026-12-07). Voiceover, character images and retakes are not included.
+
+Earlier versions quoted Clip Pass packs at $2.50–$3.33 per clip. Those packs have been retired.
+
+BytePlus and fal.ai are the model's official / hosted list prices for the same 30-second Seedance output.
 
 ## How much is AlphaDrama per month?
 
-AlphaDrama plans, USD, checked 2026-12-07:
+AlphaDrama plans, USD, checked 2026-12-26:
 
 | Plan | Price / month | Credits / month | First month |
 |---|---|---|---|
@@ -58,10 +61,10 @@ Output:
 
 ```
 60s Seedance 2.5 (720p)
-  AlphaDrama: $5.00 - $6.66
+  AlphaDrama: $3.35 - $4.64
   BytePlus:   $13.86
   fal.ai:     $28.38
-  You save vs BytePlus: $7.20 - $8.86
+  You save vs BytePlus: $9.22 - $10.51
 ```
 
 ### As data
@@ -72,11 +75,11 @@ Output:
 
 ### How much does Seedance 2.5 cost per second?
 
-$0.083–$0.111 per second on AlphaDrama flat pricing for a 30-second 720p clip. That is $2.50–$3.33 per 30 seconds.
+$0.056–$0.077 per second on AlphaDrama monthly plans for a full 30-second 720p clip. That is $1.68–$2.32 per clip. The per-clip price is fixed, so shorter clips cost more per second.
 
 ### Is AlphaDrama cheaper than BytePlus for Seedance?
 
-Yes, for the same 30-second Seedance 2.5 output: $2.50–$3.33 on AlphaDrama vs about $6.93 on BytePlus and about $14.19 on fal.ai, checked 2026-12-07.
+Yes, for the same 30-second Seedance 2.5 output: $1.68–$2.32 on AlphaDrama vs about $6.93 on BytePlus and about $14.19 on fal.ai. For clips under about 10 seconds, per-second billing on BytePlus can be cheaper. AlphaDrama price checked 2026-12-26; BytePlus and fal.ai checked 2026-12-07.
 
 ### How many seconds do I get for $19?
 
